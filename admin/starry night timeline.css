@@ -1,0 +1,876 @@
+/*
+
+            「 starry night 」
+
+  TEMPLATE CRIADO POR ROSS, NÃO TIRE OS CRÉDITOS
+
+*/
+
+@font-face {
+  font-family: 'Hikou Outline';
+  src: url(https://dl.dropbox.com/s/dg0q16ooq2vbies/Hikou%20Outline.otf) format('woff2');
+}
+
+@font-face {
+  font-family: 'Hikou';
+  src: url(https://dl.dropbox.com/s/8sbzv5r5ma6bpef/Hikou%20Regular.otf) format('woff2');
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Noto Sans'), local('NotoSans'), url(https://fonts.gstatic.com/s/notosans/v9/o-0IIpQlx3QUlC5A4PNr6zRAW_0.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Noto Sans'), local('NotoSans'), url(https://fonts.gstatic.com/s/notosans/v9/o-0IIpQlx3QUlC5A4PNr5TRA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Poppins Regular'), local('Poppins-Regular'), url(https://fonts.gstatic.com/s/poppins/v9/pxiEyp8kv8JHgFVrJJnecmNE.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Poppins Regular'), local('Poppins-Regular'), url(https://fonts.gstatic.com/s/poppins/v9/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#rstarryposts {
+  width: 800px;
+  font: 12px/180% 'Noto Sans';
+  position: relative;
+  --lightcolor: #c2b5f7;
+  --darkercolor: #9a8cd2;
+  --shadowcolor: #40356d;
+}
+
+#rstarryposts b {
+  color: var(--darkercolor);
+}
+
+#rstarryposts div::-webkit-scrollbar {
+  width: 4px;
+  border: 1px solid var(--darkercolor);
+}
+
+#rstarryposts div::-webkit-scrollbar-thumb {
+  background: var(--darkercolor);
+}
+
+#rstarryposts .rcontainer {
+  background: var(--darkercolor) url(https://i.pinimg.com/originals/76/dc/34/76dc3474458467236e07dca733122c44.png) fixed center/cover;
+  background-blend-mode: multiply;
+  border: 1px solid #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+#rstarryposts .rheader {
+  height: 155px;
+  position: relative;
+  padding: 55px 65px 110px;
+  color: #bdbdbd;
+  overflow: hidden;
+}
+
+#rstarryposts .rcontainer::before {
+  width: 100%;
+  height: 100%;
+  content: "";
+  background: linear-gradient(#27272787, #272727d9);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#rstarryposts .rtitulo {
+  width: 240px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: left;
+}
+
+#rstarryposts .rheader h1 {
+  margin: 0;
+  color: var(--darkercolor);
+  text-transform: uppercase;
+  font: 82px/60px 'Hikou';
+  letter-spacing: -3px;
+}
+
+#rstarryposts .rheader h1 b {
+  display: block;
+  font-size: 100px;
+  font-weight: normal;
+  font-family: 'Hikou Outline';
+}
+
+#rstarryposts .rheader h1 i {
+  display: block;
+  font-style: normal;
+  margin-top: -15px;
+  margin-left: 15px;
+}
+
+#rstarryposts .rimg {
+  width: 220px;
+  height: 120px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 80px 0 0 60px;
+}
+
+#rstarryposts .rimg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#rstarryposts .rsub {
+  width: 150px;
+  font: 9px/150% 'Poppins';
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: justify;
+  position: absolute;
+  bottom: 95px;
+  left: 180px;
+}
+
+#rstarryposts .rcontainer-audio {
+  position: absolute;
+  left: 193px;
+  bottom: 55px;
+  opacity: .7;
+}
+
+#rstarryposts audio {
+  width: 115px;
+  height: 20px;
+}
+
+#rstarryposts .rpost {
+  max-height: 340px;
+  overflow: auto;
+  position: relative;
+  margin: -20px 55px 35px;
+  background: #e0e0e0;
+  padding: 0 20px;
+  border: solid #e0e0e0;
+  border-width: 55px 30px;
+  color: #000;
+  text-align: justify;
+}
+
+#rstarryposts .rgroups {
+  width: 100%;
+  padding: 25px 0;
+  background: linear-gradient(transparent, #2727272b);
+  color: #d0d0d0;
+  position: relative;
+}
+
+#rstarryposts .rtime b {
+  font: 57px/47px 'Hikou';
+  display: block;
+  letter-spacing: -3px;
+  word-spacing: -3px;
+}
+
+#rstarryposts .rfirst b, #rstarryposts .rlast b {
+  line-height: 65px;
+}
+
+#rstarryposts .rtime t b::first-line {
+  font-size: 70px;
+  font-family: 'Hikou Outline';
+}
+
+#rstarryposts .rtime i {
+  display: inline-block;
+  font: 9px/150% 'Poppins';
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: justify;
+  margin: 0 0 10px;
+}
+
+#rstarryposts .rfirst::after, #rstarryposts .rlast::before, #rstarryposts .revent::before {
+  width: 12px;
+  height: 12px;
+  display: block;
+  content: "";
+  border: 1px solid var(--darkercolor);
+  border-radius: 100%;
+}
+
+#rstarryposts .rdivi {
+  width: 1px;
+  padding: 60px 0;
+  margin: 0 auto;
+  background: var(--darkercolor);
+  color: #fff;
+}
+
+#rstarryposts .revent {
+  width: 370px;
+}
+
+#rstarryposts .revent:nth-child(odd) {
+  margin: 0 25px 0 25px;
+}
+
+#rstarryposts .revent:nth-child(even) {
+  margin: 0 0 0 -275px;
+}
+
+#rstarryposts .revent t {
+  display: block;
+  position: absolute;
+  width: 280px;
+  margin-top: -8px;
+  text-align: left;
+  right: 107px;
+  padding: 0 0 0 5px;
+}
+
+#rstarryposts .revent t b {
+  display: inline-block;
+  padding: 15px 0 5px 0;
+}
+
+#rstarryposts .revent i {
+  display: block;
+  font-style: normal;
+}
+
+#rstarryposts .revent .ricon {
+  width: 80px;
+  height: 80px;
+  background: center/cover;
+  border-radius: 100%;
+  position: absolute;
+  top: -38px;
+  right: 50px;
+}
+
+#rstarryposts .revent .rdesc {
+  width: 100%;
+  height: 150px;
+  overflow: auto;
+  background: #e0e0e0;
+  color: #000;
+  text-align: justify;
+  font-size: 11px;
+  line-height: 18px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border: solid #e0e0e0;
+  border-width: 23px 18px 22px;
+  margin: 10px 0 0;
+}
+
+#rstarryposts .revent t b::before {
+  width: 65%;
+  height: 1px;
+  background: var(--darkercolor);
+  display: block;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#rstarryposts .revent:nth-child(4n+1) t {
+  text-align: right;
+  left: 100px;
+}
+
+#rstarryposts .revent:nth-child(4n+1) .ricon {
+  left: 60px;
+}
+
+#rstarryposts .revent:nth-child(4n+1) t b::before {
+  left: 107px;
+}
+
+#rstarryposts .rlast t b {
+  margin-top: 10px;
+}
+
+#rstarryposts .roverlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0009;
+  transition: all .6s;
+  visibility: hidden;
+  opacity: 0;
+}
+
+#rstarryposts .roverlay:target {
+  visibility: visible;
+  opacity: 1;
+}
+
+#rstarryposts &:target {
+  visibility: visible;
+  opacity: 1;
+}
+
+#rstarryposts .roverlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0009;
+}
+
+#rstarryposts .rpopup {
+  margin: 0 auto;
+  background: var(--darkercolor) url(https://i.imgur.com/RglDFCs.png) bottom center/cover;
+  background-blend-mode: multiply;
+  width: 90%;
+  min-width: 1000px;
+  height: 93vh;
+  position: relative;
+  top: 50%;
+  transform: translatey(-50%);
+  text-align: center;
+  z-index: 100;
+  overflow: hidden;
+  transition: all .5s ease-in-out;
+}
+
+#rstarryposts .rtabs {
+  width: 100%;
+  height: 100%;
+}
+
+#rstarryposts .rtab {
+  width: 100%;
+  height: 100%;
+}
+
+#rstarryposts .rtab input[type="radio"] {
+  display: none;
+}
+
+#rstarryposts .rtab input[type="radio"] ~ label.rpopuptabs {
+  cursor: crosshair;
+  margin: 0 10px;
+  line-height: 24px;
+  font-family: 'Hikou';
+  letter-spacing: -4px;
+  font-size: 80px;
+  position: absolute;
+  z-index: 5;
+  bottom: 43px;
+  color: #000;
+  -webkit-text-stroke: 1px var(--darkercolor);
+}
+
+#rstarryposts .rtab:nth-child(1) label.rpopuptabs {
+  right: 115px;
+}
+
+#rstarryposts .rtab:nth-child(2) label.rpopuptabs {
+  right: 60px;
+}
+
+#rstarryposts .rtab input[type="radio"]:checked ~ label.rpopuptabs {
+  color: var(--darkercolor);
+}
+
+#rstarryposts .rtabcontent {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#rstarryposts .rgname, #rstarryposts .rgagency {
+  width: 100%;
+  text-align: center;
+  color: var(--darkercolor);
+  font: bold 8px/0 'Poppins';
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  position: absolute;
+  opacity: 0;
+  transition: all .8s ease;
+}
+
+#rstarryposts .rgname {
+  top: 25px;
+}
+
+#rstarryposts .rgagency {
+  bottom: 25px;
+}
+
+#rstarryposts .roverlay:hover .rgname, #rstarryposts .roverlay:hover .rgagency {
+  opacity: 1;
+}
+
+#rstarryposts .rpopupcontainer {
+  width: calc(100% - 100px);
+  height: calc(100% - 100px);
+  padding: 1px 0 0 1px;
+  overflow: hidden;
+  margin: 0 auto;
+  position: relative;
+  top: 50%;
+  transform: translatey(-50%);
+  color: #bdbdbd;
+}
+
+#rstarryposts .rtab input[type="radio"]:checked ~ label.rpopuptabs ~ .rtabcontent .rpopupcontainer {
+  z-index: 2;
+}
+
+#rstarryposts .rbgcontainer {
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+  background: #000000f0;
+  background-clip: content-box;
+  border: 40px solid #000000f0;
+  outline: 1px solid var(--darkercolor);
+  transition: all .8s ease;
+}
+
+#rstarryposts .rtab:nth-child(1) input[type="radio"] ~ label.rpopuptabs ~ .rtabcontent .rbgcontainer {
+  margin-top: -59%;
+}
+
+#rstarryposts .rtab:nth-child(1) input[type="radio"]:checked ~ label.rpopuptabs ~ .rtabcontent .rbgcontainer {
+  margin-top: 0;
+}
+
+#rstarryposts .rtab:nth-child(2) input[type="radio"] ~ label.rpopuptabs ~ .rtabcontent .rbgcontainer {
+  margin-top: 59%;
+}
+
+#rstarryposts .rtab:nth-child(2) input[type="radio"]:checked ~ label.rpopuptabs ~ .rtabcontent .rbgcontainer {
+  margin-top: 0;
+}
+
+#rstarryposts .rtab:nth-child(2) label.rpopuptabs {
+  right: 60px;
+}
+
+#rstarryposts a.rclose {
+  font: 150px/0 'Hikou';
+  color: var(--darkercolor);
+  text-decoration: none;
+  position: absolute;
+  z-index: 5;
+  top: 35px;
+  right: 10px;
+}
+
+#rstarryposts .rgrintro {
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  overflow: hidden;
+  transition: all 1s ease;
+}
+
+#rstarryposts .roverlay:hover .rgrintro {
+  height: 0;
+  transition-delay: 1s;
+}
+
+#rstarryposts .rgroupinfo {
+  width: 50%;
+  height: 100%;
+  display: inline-block;
+  vertical-align: top;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 1s ease;
+}
+
+#rstarryposts .roverlay:hover .rgroupinfo {
+  top: 100%;
+  transition-delay: 1s;
+}
+
+#rstarryposts .rgrtitle {
+  font: 103px/75% 'Hikou Outline';
+  letter-spacing: -6px;
+  color: var(--darkercolor);
+  margin: 23% 0 35px;
+}
+
+#rstarryposts .rbasics {
+  width: 23%;
+  margin: 10px 0 0 30%;
+}
+
+#rstarryposts .rgdate, #rstarryposts .rbasicsinf {
+  font: 10px/200% 'Poppins';
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+#rstarryposts .rgdate b, #rstarryposts .rbasicsinf b {
+  color: var(--darkercolor);
+  padding-right: 7px;
+}
+
+#rstarryposts .rgroupinfo .rbasics {
+  width: 100%;
+}
+
+#rstarryposts .rgrimg {
+  width: 40%;
+  height: 73%;
+  margin: 3% 9% 0 0;
+  float: right;
+  background: center/cover;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transition: all 1s ease;
+}
+
+#rstarryposts .roverlay:hover .rgrimg {
+  top: 100%;
+  transition-delay: 1s;
+}
+
+#rstarryposts .rgroupdesc {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+#rstarryposts .rgtxt {
+  width: calc(60% - 20px);
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  line-height: 160%;
+  text-align: justify;
+  padding: 0 10px;
+  margin: 0 10px 12px;
+}
+
+#rstarryposts .rginfo {
+  width: 40%;
+  display: inline-block;
+  vertical-align: top;
+}
+
+#rstarryposts .rmusicas {
+  width: 100%;
+  margin: 20px 0;
+}
+
+#rstarryposts .rpopupcontainer h1 {
+  display: inline-block;
+  margin: 40px auto 30px;
+  text-align: left;
+  font: 53px/50% 'Hikou Outline';
+  letter-spacing: -1px;
+  color: var(--darkercolor);
+}
+
+#rstarryposts .rpopupcontainer h1 b {
+  font-weight: normal;
+}
+
+#rstarryposts .rpopupcontainer h1 i {
+  font-size: 58px;
+  font-family: 'Hikou';
+  font-style: normal;
+  display: block;
+  margin-left: 25px;
+}
+
+#rstarryposts .rmusicas iframe {
+  width: 80%;
+  height: 110px;
+}
+
+#rstarryposts .rgdate {
+  padding-left: 50px;
+}
+
+#rstarryposts .rmembros {
+  width: 100%;
+}
+
+#rstarryposts .rmemimgcont label {
+  width: 80px;
+  height: 70px;
+  cursor: crosshair;
+  background: center/cover;
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 4px;
+  filter: brightness(85%) grayscale(1);
+  transition: all .4s ease;
+}
+
+#rstarryposts .rmembtab:nth-child(even) label {
+  margin-top: 10px;
+}
+
+#rstarryposts .rmemimgcont input[type="radio"]:checked ~ label {
+  filter: grayscale(0);
+}
+
+#rstarryposts .rmemimgcont label ~ .rnames span {
+  font: 81px/100% 'Hikou Outline';
+  color: var(--darkercolor);
+  letter-spacing: -1px;
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  position: absolute;
+}
+
+#rstarryposts .rmembtab {
+  display: inline-block;
+}
+
+#rstarryposts .rmeminfocont {
+  width: 100%;
+  height: calc(100% - 105px);
+  overflow: auto;
+  position: absolute;
+  top: 100px;
+  left: 0;
+  opacity: 0;
+  transition: all .5s ease;
+}
+
+#rstarryposts .rmemimgcont input[type="radio"]:checked ~ label ~ .rmeminfocont {
+  opacity: 1;
+  z-index: 2;
+}
+
+#rstarryposts .rmeminfocont h1 {
+  display: inline-block;
+  margin: 25px 0;
+}
+
+#rstarryposts .rcannon h1 {
+  margin-left: 7%;
+}
+
+#rstarryposts .rmeminfocont h2 {
+  margin: 25px 0 0;
+  font: 81px/100% 'Hikou Outline';
+  color: var(--darkercolor);
+  letter-spacing: -1px;
+}
+
+#rstarryposts .rmeminfocont h1 b {
+  font-size: 90px;
+}
+
+#rstarryposts .rmeminfocont h1 i {
+  font-size: 80px;
+}
+
+#rstarryposts .rcannon .rbasics {
+  margin: 10px 0 0 40%;
+}
+
+#rstarryposts .rindivmemimg {
+  width: 200px;
+  height: 240px;
+  background: center/cover;
+  float: right;
+  margin-top: 2%;
+  margin-right: 16%;
+}
+
+#rstarryposts .rcannon .rindivmemimg {
+  height: 320px;
+  margin-top: 5%;
+  margin-right: 5%;
+}
+
+#rstarryposts .rvantdesv {
+  width: 43%;
+  margin-top: -55px;
+  margin-left: 5%;
+}
+
+#rstarryposts .rvantagens, #rstarryposts .rdesvantagens {
+  width: 50%;
+  font: 10px/200% 'Poppins';
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#rstarryposts .rvantagens {
+  text-align: left;
+}
+
+#rstarryposts .rdesvantagens {
+  float: right;
+  text-align: right;
+  margin-top: -45px;
+}
+
+#rstarryposts .rvantagens b, #rstarryposts .rdesvantagens b {
+  width: 100%;
+  display: block;
+  text-align: left;
+  padding: 0 0 10px;
+  font: 52px/100% 'Hikou';
+  color: var(--darkercolor);
+  letter-spacing: -2px;
+}
+
+#rstarryposts .rvantagens b {
+  font-family: 'Hikou Outline';
+}
+
+#rstarryposts .rmembgif {
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  background: center/cover;
+  position: absolute;
+  margin: 35px 0 0 4%;
+}
+
+#rstarryposts .rhabilidades {
+  width: 100%;
+  margin-top: 130px;
+}
+
+#rstarryposts .rhabsprim, #rstarryposts .rhabssec {
+  width: 48%;
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+
+#rstarryposts .rhabsprim i, #rstarryposts .rhabssec i {
+  display: block;
+  font: 52px/100% 'Hikou';
+  color: var(--darkercolor);
+  letter-spacing: -2px;
+  margin: -30px 0 10px 0;
+}
+
+#rstarryposts .rhabsprim i {
+  text-align: right;
+}
+
+#rstarryposts .rhabsprim {
+  text-align: left;
+  margin-right: 4%;
+}
+
+#rstarryposts .rhabssec i {
+  text-align: left;
+}
+
+#rstarryposts .rhabssec {
+  text-align: right;
+}
+
+#rstarryposts .rhab {
+  width: calc(50% - 40px);
+  display: inline-block;
+  margin: 5px 20px 5px;
+  text-align: left;
+  position: relative;
+}
+
+#rstarryposts .rhab p {
+  width: 100%;
+  height: 6px;
+  box-sizing: border-box;
+  line-height 3px;
+  margin: 0 0;
+  background: var(--darkercolor);
+}
+
+#rstarryposts .rhab::after {
+  width: 100%;
+  height: 6px;
+  box-sizing: border-box;
+  display: block;
+  content: "";
+  border: 1px solid var(--darkercolor);
+  position: absolute;
+  bottom: 0;
+}
+
+#rstarryposts .rhab b {
+  display: inline-block;
+  color: #bdbdbd;
+  font: 9px/5px 'Poppins';
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#rstarryposts .rcuriosidades {
+  margin-top: 40px;
+  text-align: justify;
+  padding: 0 20px 0 0;
+}
+
+#rstarryposts .rcuriosidades h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#rstarryposts a[href="https://is.gd/rossr"] {
+  height: 12px;
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+  
+#rstarryposts:after {
+  display: block;
+  content: "「RR」";
+  font: bold 7px/12px 'Arial';  
+  text-transform: uppercase;
+  opacity: .7;
+}
+
+#rstarryposts:hover::after {
+  content: "「is.gd/rossr」";
+}
