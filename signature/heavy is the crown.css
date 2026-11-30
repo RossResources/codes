@@ -1,0 +1,100 @@
+/*
+
+       _ __ ___  ___ ___   _ __ ___  ___  ___  _   _ _ __ ___ ___  ___ 
+      | '__/ _ \/ __/ __| | '__/ _ \/ __|/ _ \| | | | '__/ __/ _ \/ __|
+      | | | (_) \__ \__ \ | | |  __/\__ \ (_) | |_| | | | (_|  __/\__ \
+      |_|  \___/|___/___/ |_|  \___||___/\___/ \__,_|_|  \___\___||___/
+
+
+                      https://rossresources.tumblr.com/
+   
+                    CRIADO POR ROSS, NÃO TIRE OS CRÉDITOS
+
+                                *:･ﾟ✧*:･ﾟ✧
+
+                   CREATED BY ROSS DON'T REMOVE MY CREDITS
+          
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Karla&display=swap');
+
+#rr_heavy-is-the-crown {
+  --width: 400px;
+  --img-size: 125px;
+  --outer-spacing: 35px;
+  --inner-spacing: 20px;
+  --bg-outer: #1f1f1f;
+  --bg-inner: #181818;
+  --accent: #bfaf58;
+  --text-main: #dadada;
+  position: relative;
+  color: var(--text-main);
+}
+
+#rr_heavy-is-the-crown * {
+  box-sizing: border-box;
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] ~ .rcontainer {
+  width: var(--width);
+  background-image: linear-gradient(90deg, var(--accent) 25%, var(--bg-outer) 25%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--inner-spacing);
+  padding: var(--outer-spacing);
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] ~ .rcontainer img {
+  width: var(--img-size);
+  height: var(--img-size);
+  object-fit: cover;
+  box-shadow: 1px 1px 20px #00000061;
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] ~ .rcontainer .rtxt {
+  width: calc(100% - var(--img-size) - 20px);
+  height: var(--img-size);
+  background-color: var(--bg-inner);
+  border-bottom: 5px solid var(--accent);
+  padding: 20px;
+  overflow: auto;
+  font-family: 'Karla', sans-serif;
+  font-size: .7em;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] ~ .rcontainer .rtxt span {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent);
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] ~ .rcontainer .rtxt > div {
+  position: relative;
+  top: 50%;
+  transform: translatey(-50%);
+}
+
+#rr_heavy-is-the-crown a[href="https://is.gd/rossr"] {
+  height: 12px;
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+#rr_heavy-is-the-crown:after {
+  display: block;
+  content: "「RR」";
+  font: bold 7px/12px 'Arial';
+  text-transform: uppercase;
+  opacity: .7;
+}
+
+#rr_heavy-is-the-crown:hover::after {
+  content: "「is.gd/rossr」";
+}
