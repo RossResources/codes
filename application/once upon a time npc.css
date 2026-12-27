@@ -1,0 +1,250 @@
+/*
+
+       _ __ ___  ___ ___   _ __ ___  ___  ___  _   _ _ __ ___ ___  ___ 
+      | '__/ _ \/ __/ __| | '__/ _ \/ __|/ _ \| | | | '__/ __/ _ \/ __|
+      | | | (_) \__ \__ \ | | |  __/\__ \ (_) | |_| | | | (_|  __/\__ \
+      |_|  \___/|___/___/ |_|  \___||___/\___/ \__,_|_|  \___\___||___/
+
+
+                      https://rossresources.tumblr.com/
+   
+                    CRIADO POR ROSS, NÃO TIRE OS CRÉDITOS
+
+                                *:･ﾟ✧*:･ﾟ✧
+
+                   CREATED BY ROSS DON'T REMOVE MY CREDITS
+          
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:wght@400;800&display=swap');
+
+@font-face {
+    font-family: 'Cherolina';
+    src: url(https://dl.dropbox.com/s/nkvnl4t7ecmnoa2/Cherolina.ttf) format('woff2');
+}
+
+/* scroll bar styling */
+
+#ronceuponatimenpc *::-webkit-scrollbar { 
+  width: 3px; 
+} 
+#ronceuponatimenpc *::-webkit-scrollbar-track { 
+  width: 1px;
+  background: var(--background-color);
+}
+#ronceuponatimenpc *::-webkit-scrollbar-thumb { 
+  width: 9px;
+  background: var(--border-color)!important;
+}
+
+#ronceuponatimenpc {
+  --background-color: #e5e5e5;
+  --border-color: #6e8f89;
+  --text-color: #000;
+  
+  --corner-position: -30px;
+  --corner-thickness: 6px;
+  white-space: normal;
+}
+
+#ronceuponatimenpc * {
+  transition: all .5s ease;
+}
+
+#ronceuponatimenpc .rcontainer {
+  width: 360px;
+  height: 540px;
+  margin: 0 5px;
+  display: inline-block;
+  background: url(https://i.pinimg.com/564x/ac/34/54/ac3454ad82b49de2b92d1114e99b6b7b.jpg) fixed center/cover;
+  background-color: var(--background-color);
+  background-blend-mode: soft-light;
+  border: 1px transparent;
+  position: relative;
+  
+  font: 12px/100% 'Poppins', sans-serif;
+  color: var(--text-color);
+}
+
+#ronceuponatimenpc .rposition {
+  position: relative;
+  top: 50%;
+  transform: translatey(-50%);
+}
+
+#ronceuponatimenpc .rborder {
+  position: absolute;
+  top: 25px;
+  bottom: 25px;
+  left: 25px;
+  right: 25px;
+  border: var(--corner-thickness) solid var(--border-color);
+  outline: 1px solid var(--border-color);
+  outline-offset: 6px;
+}
+
+#ronceuponatimenpc .rborder .rcorner {
+  width: 50px;
+  height: 50px;
+  border: solid var(--border-color);
+  position: absolute;
+}
+
+#ronceuponatimenpc .rborder .rcorner.rtl {
+  border-width: 0 var(--corner-thickness) var(--corner-thickness) 0;
+  top: var(--corner-position);
+  left: var(--corner-position);
+}
+
+#ronceuponatimenpc .rborder .rcorner.rtr {
+  border-width: 0 0 var(--corner-thickness) var(--corner-thickness);
+  top: var(--corner-position);
+  right: var(--corner-position);
+}
+
+#ronceuponatimenpc .rborder .rcorner.rbl {
+  border-width: var(--corner-thickness) var(--corner-thickness) 0 0;
+  bottom: var(--corner-position);
+  left: var(--corner-position);
+}
+
+#ronceuponatimenpc .rborder .rcorner.rbr {
+  border-width: var(--corner-thickness) 0 0 var(--corner-thickness);
+  bottom: var(--corner-position);
+  right: var(--corner-position);
+}
+
+#ronceuponatimenpc .rlinetp {
+  width: 1px;
+  height: 15%;
+  background: var(--border-color);
+  position: absolute;
+  left: 50%;
+  right: 50%;
+  top: -30px;
+}
+
+#ronceuponatimenpc .rlinebt {
+  width: 1px;
+  height: 10%;
+  background: var(--border-color);
+  position: absolute;
+  left: 50%;
+  right: 50%;
+  bottom: -30px;
+}
+
+#ronceuponatimenpc .rcontainer .rcover {
+  width: 160px;
+  height: 256px;
+  background: center/cover;
+  background-clip: content-box;
+  border-radius: 300px 300px 0 0;
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  margin-top: 25px;
+  position: relative;
+  bottom: 0;
+}
+
+#ronceuponatimenpc .rcontainer:hover .rcover {
+  opacity: 0;
+  bottom: 100px;
+}
+
+#ronceuponatimenpc .rtitle {
+  width: 100%;
+  margin-top: 30px;
+  color: var(--border-color);
+  font: 50px/100% 'Cherolina', cursive;
+  text-transform: lowercase;
+  position: relative;
+  top: 0;
+}
+
+#ronceuponatimenpc .rcontainer:hover .rtitle {
+  top: 100px;
+  opacity: 0;
+}
+
+#ronceuponatimenpc .rtitle b {
+  width: 100%;
+  display: block;
+  font: 54px/100% 'Abril Fatface', cursive;
+  letter-spacing: -2px;
+}
+
+#ronceuponatimenpc .rtitle i {
+  display: block;
+  font-style: normal;
+  position: relative;
+  top: 0;
+}
+
+#ronceuponatimenpc .rcontainer .rinfo {
+  width: calc(100% - 30px);
+  opacity: 0;
+  position: absolute;
+  top: 60px;
+  left: 15px;
+}
+
+#ronceuponatimenpc .rcontainer:hover .rinfo {
+  opacity: 1;
+}
+
+#ronceuponatimenpc .rinfo .rbasicinfo {
+  display: inline-block;
+  margin: 3px 18px;
+  padding-bottom: 10px;
+}
+
+#ronceuponatimenpc .rinfo .rbasicinfo b {
+  display: block;
+  font: 800 9px/200% 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--border-color);
+}
+
+#ronceuponatimenpc .rinfo .rbasicinfo i {
+  display: block;
+  color: var(--text-color);
+  font-style: normal;
+  font-size: 13px;
+}
+
+#ronceuponatimenpc .rcontainer .rtxt {
+  visibility: hidden;
+  width: calc(100% - 50px);
+  height: 250px;
+  overflow: auto;
+  padding: 0 10px;
+  box-sizing: border-box;
+  position: absolute;
+  top: 170px;
+  left: 25px;
+  font: 12px/150% 'Poppins', sans-serif;
+  color: var(--text-color);
+  text-align: justify;
+  letter-spacing: .5px;
+  white-space: break-spaces;
+  opacity: 0;
+}
+
+#ronceuponatimenpc .rcontainer:hover .rtxt {
+  visibility: visible;
+  opacity: 1;
+}
+
+#ronceuponatimenpc:after {
+  display: block;
+  content: "「R」";
+  font: bold 7px/12px 'Arial';
+  text-transform: uppercase;
+  opacity: .3;
+}
+
+#ronceuponatimenpc:hover::after {
+  content: "「ROSS RESOURCES」";
+}
